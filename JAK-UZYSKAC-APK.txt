@@ -1,0 +1,7 @@
+Foto Pracownia 0.5 — kompilacja testowa w GitHub Actions
+1. Rozpakuj ZIP. Utwórz własne prywatne repozytorium na github.com/new.
+2. Prześlij całą zawartość katalogu projektu do głównego katalogu repozytorium, włącznie z ukrytym katalogiem .github (plik .github/workflows/android.yml). Możesz użyć GitHub Desktop lub git.
+3. W repozytorium wybierz Actions > Budowanie APK > Run workflow. Jeżeli kompilacja uruchomiła się automatycznie, nie musisz jej uruchamiać drugi raz.
+4. Po udanym przebiegu otwórz go i pobierz artefakt FotoPracownia-0.5-test. Rozpakuj pobrany ZIP.
+5. Przenieś APK na telefon z Androidem 8 lub nowszym. Zezwól na instalowanie z danego źródła, jeśli telefon o to poprosi.
+Uwaga: kompilacja nie została uruchomiona w środowisku autora tego pakietu. APK jest wersją debug; nie jest wydaniem produkcyjnym. Kolejne kompilacje mogą mieć inny klucz debug i wymagać odinstalowania wcześniejszej wersji (co może usunąć dane aplikacji).
